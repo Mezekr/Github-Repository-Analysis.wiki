@@ -19,6 +19,6 @@ Vorgesehene Library ist .NET → octokit.net. https://github.com/octokit/octokit
 
 
 <!--more-->
-|pr.fullName||pr.creationDate|pr.commits count|pr.PullRequeastCount|pr.Issues Number|pr.folksCount|pr.ContrubutorsCount |pr.htmlUrl||
-| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+|pr.fullName|pr.creationDate|pr.commits count|pr.PullRequeastCount|pr.Issues Number|pr.folksCount|pr.ContrubutorsCount |pr.htmlUrl|
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | 
 |   |   |   |   |   |   |   |   |   |   |
