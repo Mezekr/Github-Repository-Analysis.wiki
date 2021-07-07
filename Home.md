@@ -13,7 +13,7 @@ This package will analyze Project or Repository in Github. As input, it accepts 
 + project HTML URL
 
 Then project data will be stored in DataFrame and displayed as Graph.
-Vorgesehene Library ist .NET → octokit.net. https://github.com/octokit/octokit.net 
+The library intended for this purpose is .NET → octokit.net. https://github.com/octokit/octokit.net 
 
 
 
@@ -22,3 +22,6 @@ Vorgesehene Library ist .NET → octokit.net. https://github.com/octokit/octokit
 |pr.fullName|pr.creationDate|pr.commits count|pr.PullRequeastCount|pr.Issues Number|pr.folksCount|pr.ContrubutorsCount |pr.htmlUrl|
 | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | 
 |   |   |   |   |   |   |   |   |   |   |
+
+
+![UML](https://www.planttext.com/api/plantuml/img/JOyn3eCm34Ntd29Z43TWQjMgbJfqAEq1qc0HL8YHxI1LYBit6Q1uilpV__e-i5YIEFHAkTuowneiEV-04MUbvwHAvnRTTjB6zuk1TALheIwqIfN_yp6AHoFuWR3gHRLpPHQ4KYgZ87rDNkzsW8rEn8qn29vuCfg0OoyxqV7qnBCLUw7aCgCLl_OeSzQLxEXDim9wGmkrg3m724rwymS0)
