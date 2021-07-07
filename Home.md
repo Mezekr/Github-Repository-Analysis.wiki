@@ -11,6 +11,7 @@ This package will analyze Project or Repository in Github. As input, it accepts 
 + project folks count
 + project Contributors count
 + project HTML URL
++ project Stars
 
 Then project data will be stored in DataFrame and displayed as Graph.
 The library intended for this purpose is .NET → octokit.net. https://github.com/octokit/octokit.net 
@@ -19,8 +20,8 @@ The library intended for this purpose is .NET → octokit.net. https://github.co
 
 
 <!--more-->
-|pr.fullName|pr.creationDate|pr.commits count|pr.PullRequeastCount|pr.Issues Number|pr.folksCount|pr.ContrubutorsCount |pr.htmlUrl|
-| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | 
+|pr.fullName|pr.creationDate|pr.commits count|pr.PullRequeastCount|pr.Issues Number|pr.folksCount|pr.ContrubutorsCount |pr.htmlUrl|pr.Stars|
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |--------|
 |   |   |   |   |   |   |   |   |   |   |
 
 
